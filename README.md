@@ -1,5 +1,7 @@
 # Shortlist
 
+[Launch the live demo](https://shortlist-job-tracker.regalprimrose128.chatgpt.site)
+
 ## About
 
 Shortlist keeps your job search organized from the first saved opening to the final offer. Move applications through hiring stages, see which follow-ups are due, and filter opportunities by company or role. Built with HTML, CSS Grid and vanilla JavaScript, the responsive board saves records in your browser and lets you export them as CSV.
