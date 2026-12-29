@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shortlist | Application tracker</title>
+<link rel="stylesheet" href="style.css">
+<header><nav><strong><i>✓</i> Shortlist</strong><button id="export">↓ Export CSV</button></nav></header>
+<main>
+<section class="hero"><div><small>YOUR WORKSPACE</small><h1>Job applications</h1><span id="summary"></span></div><button class="primary" id="add">＋ Add application</button></section>
+<div class="tools"><input type="search" id="search" aria-label="Search company or role" placeholder="Search company or role…"><select id="filter" aria-label="Filter by stage"><option value="">All stages</option></select><button id="clear">Remove examples</button></div>
+<div id="board"></div>
+<footer>Saved in this browser only · Select a card to edit or move it.</footer>
+</main>
+<dialog><form id="editor">
+<h2>New application</h2>
+<label>Company<input name="company" maxlength="70" required pattern=".*\S.*"></label>
+<label>Role<input name="role" maxlength="90" required pattern=".*\S.*"></label>
+<label>Stage<select name="stage" id="stage"></select></label>
+<label>Next step<input name="task" maxlength="120" placeholder="e.g. Prepare for technical round"></label>
+<label>Due date<input name="due" type="date"></label>
+<div class="actions"><button type="button" id="remove">Delete</button><button type="button" id="cancel">Cancel</button><button class="primary">Save</button></div>
+</form></dialog>
+<template><button class="card"><span class="brand"><b></b><span></span></span><strong></strong><span class="task"></span><time></time></button></template>
+<script src="app.js"></script>
+</html>
