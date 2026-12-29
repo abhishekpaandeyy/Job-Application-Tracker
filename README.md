@@ -1,6 +1,6 @@
 # Shortlist
 
-[Launch the live demo](https://shortlist-job-tracker.regalprimrose128.chatgpt.site)
+[Launch the live demo](https://abhishekpaandeyy.github.io/Job-Application-Tracker/)
 
 ## About
 
